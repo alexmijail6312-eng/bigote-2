@@ -1,0 +1,74 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#1ff8f8;
+}
+
+
+.container{
+    position: relative;
+}
+
+
+.mustache {
+    width: 180px;
+    height: 180px;
+    position: relative;
+    border-radius: 50%;
+    color: rgb(106, 28, 170);
+    box-shadow:
+        150px 240px 0 0 currentColor,
+        300px 240px 0 0 currentColor;
+}
+
+.mustache::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);
+    transform-origin: right 210px;
+}
+
+.mustache::after {
+    content: "";
+    position: absolute;
+    left: 390px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 100% 0;
+    transform: rotate(40deg);
+    transform-origin: left 210px;
+}
+
+
+.glasses{
+    position: absolute;
+    top: 10px;     
+    left: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.lens{
+    width: 170px;  
+    height: 170px; 
+    border: 12px solid black;
+    border-radius: 40%;
+    background: white;
+}
+
+.bridge{
+    width: 40px;
+    height: 14px;
+    background: black;
+}
